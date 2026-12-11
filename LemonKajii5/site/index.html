@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Brew & Bloom</title>
+    <meta name="description" content="Brew & Bloom — уютная кофейня: свежеобжаренный кофе, домашняя выпечка, Wi-Fi и розетки у каждого стола. Бронируйте столик онлайн.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom» — на главную">
+            </a>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link nav__link--active">Main</a></li>
+                    <li><a href="services.html" class="nav__link">Menu</a></li>
+                    <li><a href="prices.html" class="nav__link">Prices</a></li>
+                    <li><a href="promo.html" class="nav__link">Promo</a></li>
+                    <li><a href="contacts.html" class="nav__link">Contact us</a></li>
+                </ul>
+
+                <a href="tel:+77000000000" class="mobile-call">☎ Позвонить</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__text">
+                    <h1 class="hero__title">«Brew &amp; Bloom» coffee shop</h1>
+                    <p class="hero__subtitle">But first, coffee.</p>
+                    <div class="hero__actions">
+                        <a href="contacts.html" class="btn">Book a table</a>
+                        <button class="btn btn--outline" type="button" data-open-dialog="hours">Часы работы</button>
+                    </div>
+                </div>
+                <picture class="hero__img">
+                    <source type="image/webp"
+                            srcset="img/cappuchino-480.webp 480w, img/cappuchino-800.webp 800w, img/cappuchino-1060.webp 1060w"
+                            sizes="(min-width: 1024px) 50vw, 100vw">
+                    <img class="hero__photo" src="img/cappuchino-800.webp"
+                         width="1060" height="1039" fetchpriority="high"
+                         alt="Чашка капучино с кофейными зёрнами">
+                </picture>
+            </div>
+        </section>
+
+        <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0 H1440 V40 C1080 80 360 0 0 40 Z"/>
+        </svg>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Why people choose us?</h2>
+                <div class="features__list">
+                    <article class="feature">
+                        <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-fire"></use></svg>
+                        <h3 class="feature__title">Always fresh</h3>
+                        <p class="feature__text">Roasting the grain per week</p>
+                    </article>
+                    <article class="feature">
+                        <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-cake"></use></svg>
+                        <h3 class="feature__title">Homemade cakes</h3>
+                        <p class="feature__text">Every morning our freshly baked croissants and pies wait for you!</p>
+                    </article>
+                    <article class="feature">
+                        <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-wifi"></use></svg>
+                        <h3 class="feature__title">Wi-Fi &amp; Sockets</h3>
+                        <p class="feature__text">Comfortable to work or learn at every table.</p>
+                    </article>
+                    <article class="feature">
+                        <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-cup"></use></svg>
+                        <h3 class="feature__title">Friendly baristas</h3>
+                        <p class="feature__text">We help you choose a drink to suit your taste.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about__inner">
+                <div class="about__text">
+                    <h2 class="section-title">About us</h2>
+                    <p>Brew &amp; Bloom is a small coffee shop where every cup starts with freshly roasted beans. We roast in small batches every week, so the coffee always tastes fresh.</p>
+                    <p>Our kitchen bakes croissants, pies and cakes every morning. Come in to study, work or meet friends: there is Wi-Fi and a socket at every table.</p>
+                    <ul>
+                        <li>Fresh roasting every week</li>
+                        <li>Homemade baking every morning</li>
+                        <li>Free Wi-Fi and sockets at every table</li>
+                        <li>Cozy place for study, work and meetings</li>
+                    </ul>
+                </div>
+                <img class="about__img" src="img/interior-800.webp"
+                     srcset="img/interior-480.webp 480w, img/interior-800.webp 800w, img/interior-1080.webp 1080w"
+                     sizes="(min-width: 1024px) 50vw, 100vw"
+                     width="1080" height="605" loading="lazy" alt="Зал кофейни">
+            </div>
+        </section>
+
+
+        <section class="video-block">
+            <div class="container">
+                <h2 class="section-title">Как мы готовим кофе</h2>
+                <video class="video" controls preload="metadata" playsinline
+                       poster="img/video-poster.webp" width="380" height="720">
+                    <source src="video/coffee-720.mp4"
+                            data-desktop="video/coffee-720.mp4"
+                            data-mobile="video/coffee-480.mp4" type="video/mp4">
+                    <track kind="captions" src="video/coffee.vtt" srclang="ru"
+                           label="Русский" default>
+                    <track kind="captions" src="video/coffee-kk.vtt" srclang="kk"
+                           label="Қазақша">
+                    Ваш браузер не поддерживает видео.
+                    <a href="video/coffee-720.mp4">Скачать видео</a>.
+                </video>
+            </div>
+        </section>
+
+        <section class="gallery-block">
+            <div class="container">
+                <h2 class="section-title">Галерея</h2>
+                <div class="gallery">
+                    <img class="gallery__item gallery__item--big" src="img/gallery-1.webp" width="600" height="600" loading="lazy" alt="Зал кофейни">
+                    <img class="gallery__item" src="img/gallery-2.webp" width="600" height="600" loading="lazy" alt="Бариста готовит кофе на кофемашине">
+                    <img class="gallery__item" src="img/gallery-3.webp" width="600" height="600" loading="lazy" alt="Две чашки чая с лимоном">
+                    <img class="gallery__item" src="img/gallery-4.webp" width="600" height="600" loading="lazy" alt="Две чашки капучино на столе">
+                    <img class="gallery__item" src="img/gallery-5.webp" width="600" height="600" loading="lazy" alt="Кофе и свежий круассан">
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <div class="container">
+                <div class="reviews__head">
+                    <h2 class="section-title">Отзывы гостей</h2>
+                    <div class="reviews__controls">
+                        <button class="slider-btn" type="button" data-dir="-1" aria-label="Предыдущий отзыв">‹</button>
+                        <button class="slider-btn" type="button" data-dir="1" aria-label="Следующий отзыв">›</button>
+                    </div>
+                </div>
+
+                <div class="reviews__track" tabindex="0" aria-label="Отзывы">
+                    <blockquote class="review">
+                        <p>Лучшее место, чтобы готовиться к сессии: тихо и вкусный капучино.</p>
+                        <footer>— Айгерим, студентка</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>Круассаны каждое утро свежие, прихожу за ними перед работой.</p>
+                        <footer>— Данияр, программист</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>Удобно работать: розетки у каждого стола и быстрый Wi-Fi.</p>
+                        <footer>— Марина, дизайнер</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>Фруктовый чай просто огонь, а чизкейк съедаем вдвоём за минуту.</p>
+                        <footer>— Алия и Тимур</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>Бронировали столик на день рождения, всё прошло отлично.</p>
+                        <footer>— Сергей, гость</footer>
+                    </blockquote>
+                </div>
+                <div class="reviews__dots"></div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <h2 class="section-title">Частые вопросы</h2>
+
+            <details class="faq__item" name="faq">
+                <summary class="faq__question">Можно ли прийти с ноутбуком?</summary>
+                <div class="faq__answer">
+                    <p>Да, у каждого стола есть розетка, Wi-Fi бесплатный.</p>
+                </div>
+            </details>
+
+            <details class="faq__item" name="faq">
+                <summary class="faq__question">Есть ли растительное молоко?</summary>
+                <div class="faq__answer">
+                    <p>Да: овсяное, миндальное и кокосовое.</p>
+                </div>
+            </details>
+
+            <details class="faq__item" name="faq">
+                <summary class="faq__question">Можно ли забронировать столик?</summary>
+                <div class="faq__answer">
+                    <p>Да, заполните форму на странице «Контакты» или позвоните нам.</p>
+                </div>
+            </details>
+
+            <details class="faq__item" name="faq">
+                <summary class="faq__question">Есть ли у вас еда без глютена?</summary>
+                <div class="faq__answer">
+                    <p>Да, несколько десертов и завтраков. Уточняйте у баристы.</p>
+                </div>
+            </details>
+            </div>
+        </section>
+
+        <section class="subscribe">
+            <div class="container">
+                <h2 class="section-title">Подпишитесь на новости</h2>
+                <form class="subscribe__form" id="subscribe-form" novalidate>
+                    <div class="subscribe__field">
+                        <label class="visually-hidden" for="sub-email">E-mail</label>
+                        <input class="form__input" id="sub-email" name="email" type="email" autocomplete="email" enterkeyhint="send" placeholder="Ваш e-mail" required>
+                        <span class="form__error">Введите корректный адрес почты</span>
+                    </div>
+                    <button class="btn" type="submit">Подписаться</button>
+                    <p class="form__success" role="status" hidden>Спасибо! Вы подписаны на новости.</p>
+                </form>
+            </div>
+        </section>
+    
+        <section class="audio-block" aria-label="Аудио">
+            <div class="container">
+                <figure class="audio">
+                    <figcaption>Послушайте мелодию нашей кофейни</figcaption>
+                    <audio controls preload="none" src="audio/morning.mp3">
+                        Ваш браузер не поддерживает воспроизведение аудио.
+                    </audio>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <a href="index.html" class="footer__logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom»">
+            </a>
+            <div class="footer__contacts">
+                <a class="footer__link" href="tel:+77000000000">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+                    +7 (700) 000-00-00
+                </a>
+                <a class="footer__link" href="https://www.openstreetmap.org/#map=12/40.74/-73.97"
+                   target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+                    New York
+                </a>
+            </div>
+            <nav class="footer__nav" aria-label="Меню в подвале">
+                <a href="services.html">Menu</a>
+                <a href="prices.html">Prices</a>
+                <a href="promo.html">Promo</a>
+                <a href="contacts.html">Contact us</a>
+            </nav>
+            <p class="footer__copy">© 2026 «Brew &amp; Bloom» coffee shop</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Наверх">↑</button>
+
+    <dialog class="dialog" id="hours" aria-labelledby="hours-title">
+        <div class="dialog__body">
+            <h2 id="hours-title">Часы работы</h2>
+            <p>Пн–Пт: 8:00–22:00<br>Сб–Вс: 9:00–23:00</p>
+            <form method="dialog">
+                <button class="btn">Понятно</button>
+            </form>
+        </div>
+    </dialog>
+
+</body>
+
+</html>

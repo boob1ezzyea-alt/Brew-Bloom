@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Prices</title>
+    <meta name="description" content="Цены кофейни Brew & Bloom: напитки, десерты, завтраки, абонементы и готовые наборы.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body class="has-cta">
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom» — на главную">
+            </a>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Main</a></li>
+                    <li><a href="services.html" class="nav__link">Menu</a></li>
+                    <li><a href="prices.html" class="nav__link nav__link--active">Prices</a></li>
+                    <li><a href="promo.html" class="nav__link">Promo</a></li>
+                    <li><a href="contacts.html" class="nav__link">Contact us</a></li>
+                </ul>
+
+                <a href="tel:+77000000000" class="mobile-call">☎ Позвонить</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="container">
+
+            <h1 class="page__title">Цены</h1>
+
+            <table class="price-table">
+                <caption>Меню</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Позиция</th>
+                        <th scope="col">Объём / масса</th>
+                        <th scope="col">Цена</th>
+                        <th scope="col">Время</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Позиция">Эспрессо</td>
+                        <td data-label="Объём / масса">100 мл</td>
+                        <td data-label="Цена">900 ₸</td>
+                        <td data-label="Время">2 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Капучино</td>
+                        <td data-label="Объём / масса">300 мл</td>
+                        <td data-label="Цена">1 200 ₸</td>
+                        <td data-label="Время">4 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Латте</td>
+                        <td data-label="Объём / масса">300 мл</td>
+                        <td data-label="Цена">1 300 ₸</td>
+                        <td data-label="Время">3 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Чёрный чай</td>
+                        <td data-label="Объём / масса">300 мл</td>
+                        <td data-label="Цена">700 ₸</td>
+                        <td data-label="Время">1 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Зелёный чай</td>
+                        <td data-label="Объём / масса">300 мл</td>
+                        <td data-label="Цена">750 ₸</td>
+                        <td data-label="Время">1 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Фруктовый чай</td>
+                        <td data-label="Объём / масса">300 мл</td>
+                        <td data-label="Цена">1 000 ₸</td>
+                        <td data-label="Время">2 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Чизкейк</td>
+                        <td data-label="Объём / масса">150 г</td>
+                        <td data-label="Цена">1 500 ₸</td>
+                        <td data-label="Время">—</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Круассан</td>
+                        <td data-label="Объём / масса">80 г</td>
+                        <td data-label="Цена">900 ₸</td>
+                        <td data-label="Время">—</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Маффин</td>
+                        <td data-label="Объём / масса">120 г</td>
+                        <td data-label="Цена">850 ₸</td>
+                        <td data-label="Время">—</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Панкейки</td>
+                        <td data-label="Объём / масса">250 г</td>
+                        <td data-label="Цена">1 800 ₸</td>
+                        <td data-label="Время">20 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Омлет</td>
+                        <td data-label="Объём / масса">200 г</td>
+                        <td data-label="Цена">1 600 ₸</td>
+                        <td data-label="Время">15 мин</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Позиция">Сэндвич</td>
+                        <td data-label="Объём / масса">220 г</td>
+                        <td data-label="Цена">1 700 ₸</td>
+                        <td data-label="Время">10 мин</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 class="menu-section">Сравнение абонементов</h2>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Сравнение абонементов">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Абонемент</th>
+                            <th scope="col">Чашек в месяц</th>
+                            <th scope="col">Цена</th>
+                            <th scope="col">Скидка на десерты</th>
+                            <th scope="col">Бронь столика</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Студент</th>
+                            <td>10</td>
+                            <td>9 000 ₸</td>
+                            <td>5%</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Стандарт</th>
+                            <td>20</td>
+                            <td>17 000 ₸</td>
+                            <td>10%</td>
+                            <td>да</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Безлимит</th>
+                            <td>∞</td>
+                            <td>30 000 ₸</td>
+                            <td>15%</td>
+                            <td>да</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 class="menu-section">Наборы</h2>
+            <div class="plans">
+                <div class="plan">
+                    <h3 class="plan__title">Утро</h3>
+                    <p class="plan__price">1 800 ₸</p>
+                    <p>Капучино + круассан</p>
+                </div>
+                <div class="plan plan--popular">
+                    <h3 class="plan__title">Обед</h3>
+                    <p class="plan__price">3 200 ₸</p>
+                    <p>Суп дня + сэндвич + американо</p>
+                </div>
+                <div class="plan">
+                    <h3 class="plan__title">Вдвоём</h3>
+                    <p class="plan__price">4 500 ₸</p>
+                    <p>2 латте + 2 десерта</p>
+                </div>
+                <div class="plan">
+                    <h3 class="plan__title">Вечер</h3>
+                    <p class="plan__price">2 500 ₸</p>
+                    <p>Латте + чизкейк + круассан</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Кнопка вызова внизу экрана (только телефон и планшет) -->
+        <a href="tel:+77000000000" class="mobile-cta">Call and order now!</a>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <a href="index.html" class="footer__logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom»">
+            </a>
+            <div class="footer__contacts">
+                <a class="footer__link" href="tel:+77000000000">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+                    +7 (700) 000-00-00
+                </a>
+                <a class="footer__link" href="https://www.openstreetmap.org/#map=12/40.74/-73.97"
+                   target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+                    New York
+                </a>
+            </div>
+            <nav class="footer__nav" aria-label="Меню в подвале">
+                <a href="services.html">Menu</a>
+                <a href="prices.html">Prices</a>
+                <a href="promo.html">Promo</a>
+                <a href="contacts.html">Contact us</a>
+            </nav>
+            <p class="footer__copy">© 2026 «Brew &amp; Bloom» coffee shop</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Наверх">↑</button>
+</body>
+
+</html>

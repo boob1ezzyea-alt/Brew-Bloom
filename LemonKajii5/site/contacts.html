@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contacts</title>
+    <meta name="description" content="Контакты кофейни Brew & Bloom: адрес, телефон, часы работы и форма бронирования столика.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom» — на главную">
+            </a>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Main</a></li>
+                    <li><a href="services.html" class="nav__link">Menu</a></li>
+                    <li><a href="prices.html" class="nav__link">Prices</a></li>
+                    <li><a href="promo.html" class="nav__link">Promo</a></li>
+                    <li><a href="contacts.html" class="nav__link nav__link--active">Contact us</a></li>
+                </ul>
+
+                <a href="tel:+77000000000" class="mobile-call">☎ Позвонить</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page">
+            <div class="container">
+                <h1 class="page__title">Контакты и бронирование</h1>
+
+                <div class="contacts">
+                    <div class="contacts__info">
+                        <p><strong>Адрес:</strong> New-York, idk</p>
+                        <p><strong>Телефон:</strong> <a href="tel:+77000000000">+7 (700) 000-00-00</a></p>
+                        <p><strong>Часы работы:</strong> Пн–Пт 8:00–22:00, Сб–Вс 9:00–23:00</p>
+
+                    </div>
+
+                    <div class="contacts__map">
+                        <iframe class="map"
+                                src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                                title="Карта расположения кофейни в Нью-Йорке"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <a class="btn btn--outline map__link"
+                           href="https://www.google.com/maps/search/?api=1&amp;query=New+York"
+                           target="_blank" rel="noopener noreferrer">Открыть в приложении карт</a>
+                    </div>
+
+                    <form class="form" id="booking-form" novalidate>
+                        <h2 class="form__title">Забронировать столик</h2>
+
+                        <div class="form__field">
+                            <label class="form__label" for="name">Имя</label>
+                            <input class="form__input" id="name" name="name" type="text" autocomplete="name"
+                                enterkeyhint="next" required minlength="2">
+                            <span class="form__error">Введите имя (не менее 2 букв)</span>
+                        </div>
+
+                        <div class="form__field">
+                            <label class="form__label" for="phone">Телефон</label>
+                            <input class="form__input" id="phone" name="phone" type="tel" autocomplete="tel"
+                                enterkeyhint="next" required placeholder="+7 700 000 00 00"
+                                pattern="[+0-9\s\-\(\)]{10,18}">
+                            <span class="form__error">Введите номер телефона</span>
+                        </div>
+
+                        <div class="form__field">
+                            <label class="form__label" for="email">E-mail (необязательно)</label>
+                            <input class="form__input" id="email" name="email" type="email" autocomplete="email"
+                                enterkeyhint="next">
+                            <span class="form__error">Проверьте адрес почты</span>
+                        </div>
+
+                        <div class="form__row">
+                            <div class="form__field">
+                                <label class="form__label" for="date">Дата</label>
+                                <input class="form__input" id="date" name="date" type="date" required>
+                                <span class="form__error">Выберите дату</span>
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="time">Время</label>
+                                <input class="form__input" id="time" name="time" type="time" min="08:00" max="22:00"
+                                    step="1800" required>
+                                <span class="form__error">С 8:00 до 22:00</span>
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="guests">Гостей</label>
+                                <select class="form__input" id="guests" name="guests">
+                                    <option>1</option>
+                                    <option selected>2</option>
+                                    <option>3</option>
+                                    <option>4</option>
+                                    <option>5–8</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form__field">
+                            <label class="form__label" for="comment">Пожелания</label>
+                            <textarea class="form__input" id="comment" name="comment" rows="4" maxlength="300"
+                                enterkeyhint="done"></textarea>
+                        </div>
+                        <p class="form__counter" id="comment-counter">0 / 300</p>
+
+                        <label class="form__check">
+                            <input type="checkbox" name="agree" required>
+                            <span>Согласен(а) на обработку персональных данных</span>
+                        </label>
+
+                        <button class="btn form__submit" type="submit">Отправить заявку</button>
+                        <p class="form__success" role="status" hidden>Спасибо! Мы позвоним вам в течение 15 минут.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <a href="index.html" class="footer__logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom»">
+            </a>
+            <div class="footer__contacts">
+                <a class="footer__link" href="tel:+77000000000">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+                    +7 (700) 000-00-00
+                </a>
+                <a class="footer__link" href="https://www.openstreetmap.org/#map=12/40.74/-73.97"
+                   target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+                    New York
+                </a>
+            </div>
+            <nav class="footer__nav" aria-label="Меню в подвале">
+                <a href="services.html">Menu</a>
+                <a href="prices.html">Prices</a>
+                <a href="promo.html">Promo</a>
+                <a href="contacts.html">Contact us</a>
+            </nav>
+            <p class="footer__copy">© 2026 «Brew &amp; Bloom» coffee shop</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Наверх">↑</button>
+</body>
+
+</html>

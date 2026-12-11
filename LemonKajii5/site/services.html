@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Menu</title>
+    <meta name="description" content="Меню кофейни Brew & Bloom: кофе, чай, десерты и завтраки. Нажмите на фото, чтобы увидеть состав.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body class="has-cta">
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom» — на главную">
+            </a>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Main</a></li>
+                    <li><a href="services.html" class="nav__link nav__link--active">Menu</a></li>
+                    <li><a href="prices.html" class="nav__link">Prices</a></li>
+                    <li><a href="promo.html" class="nav__link">Promo</a></li>
+                    <li><a href="contacts.html" class="nav__link">Contact us</a></li>
+                </ul>
+
+                <a href="tel:+77000000000" class="mobile-call">☎ Позвонить</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page">
+            <div class="container">
+                <h1 class="page__title">Menu</h1>
+
+                <nav class="chips" aria-label="Разделы меню">
+                    <a href="#coffee" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-cup"></use></svg>Coffee</a>
+                    <a href="#tea" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-teapot"></use></svg>Tea</a>
+                    <a href="#desserts" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-cake"></use></svg>Desserts</a>
+                    <a href="#breakfast" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-plate"></use></svg>Breakfast</a>
+                </nav>
+
+                <h2 class="menu-section" id="coffee">Coffee</h2>
+                <div class="menu-grid">
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Cappuccino" data-product-img="img/menu-cappuccino-600.webp" data-product-text="Состав: эспрессо, молоко, молочная пена." aria-label="Открыть фото: Cappuccino">
+                            <img class="product__img" src="img/menu-cappuccino-600.webp" width="600" height="600" loading="lazy" alt="Cappuccino">
+                                <span class="product-hit">Хит</span>
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Cappuccino</h3>
+                            <p class="product__text">Эспрессо, молоко, нежная пенка. 300 ml.</p>
+                            <div class="product__footer">
+                                <span class="product__price">1 200 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Latte" data-product-img="img/latte-600.webp" data-product-text="Состав: эспрессо, много молока, лёгкая пенка." aria-label="Открыть фото: Latte">
+                            <img class="product__img" src="img/latte-600.webp" width="600" height="600" loading="lazy" alt="Latte">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Latte</h3>
+                            <p class="product__text">Кофе с молоком. 300 ml.</p>
+                            <div class="product__footer">
+                                <span class="product__price">1 300 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Espresso" data-product-img="img/espresso-600.webp" data-product-text="Состав: свежемолотый кофе, вода." aria-label="Открыть фото: Espresso">
+                            <img class="product__img" src="img/espresso-600.webp" width="600" height="600" loading="lazy" alt="Espresso">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Espresso</h3>
+                            <p class="product__text">Крепкий классический кофе. 100 ml.</p>
+                            <div class="product__footer">
+                                <span class="product__price">900 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <h2 class="menu-section" id="tea">Tea</h2>
+                <div class="menu-grid">
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Black Tea" data-product-img="img/black-tea-600.webp" data-product-text="Состав: чёрный листовой чай, вода." aria-label="Открыть фото: Black Tea">
+                            <img class="product__img" src="img/black-tea-600.webp" width="600" height="600" loading="lazy" alt="Black Tea">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Black Tea</h3>
+                            <p class="product__text">Классический чёрный чай. 300 ml.</p>
+                            <div class="product__footer">
+                                <span class="product__price">700 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Green Tea" data-product-img="img/green-tea-600.webp" data-product-text="Состав: зелёный листовой чай, вода." aria-label="Открыть фото: Green Tea">
+                            <img class="product__img" src="img/green-tea-600.webp" width="600" height="600" loading="lazy" alt="Green Tea">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Green Tea</h3>
+                            <p class="product__text">Ароматный зелёный чай. 300 ml.</p>
+                            <div class="product__footer">
+                                <span class="product__price">750 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Fruit Tea" data-product-img="img/fruit-tea-600.webp" data-product-text="Состав: ягоды, кусочки фруктов, гибискус." aria-label="Открыть фото: Fruit Tea">
+                            <img class="product__img" src="img/fruit-tea-600.webp" width="600" height="400" loading="lazy" alt="Fruit Tea">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Fruit Tea</h3>
+                            <p class="product__text">Фруктовый чай с ягодами. 300 ml.</p>
+                            <div class="product__footer">
+                                <span class="product__price">1 000 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <h2 class="menu-section" id="desserts">Desserts</h2>
+                <div class="menu-grid">
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Cheesecake" data-product-img="img/cheesecake-600.webp" data-product-text="Состав: сливочный сыр, песочная основа, сливки." aria-label="Открыть фото: Cheesecake">
+                            <img class="product__img" src="img/cheesecake-600.webp" width="600" height="600" loading="lazy" alt="Cheesecake">
+                                <span class="product-hit">Хит</span>
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Cheesecake</h3>
+                            <p class="product__text">Нежный сливочный чизкейк.</p>
+                            <div class="product__footer">
+                                <span class="product__price">1 500 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Croissant" data-product-img="img/croissant-600.webp" data-product-text="Состав: слоёное тесто, сливочное масло." aria-label="Открыть фото: Croissant">
+                            <img class="product__img" src="img/croissant-600.webp" width="600" height="600" loading="lazy" alt="Croissant">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Croissant</h3>
+                            <p class="product__text">Свежий французский круассан.</p>
+                            <div class="product__footer">
+                                <span class="product__price">900 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Muffin" data-product-img="img/muffin-600.webp" data-product-text="Состав: мука, шоколад, яйцо, сахар." aria-label="Открыть фото: Muffin">
+                            <img class="product__img" src="img/muffin-600.webp" width="600" height="600" loading="lazy" alt="Muffin">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Muffin</h3>
+                            <p class="product__text">Шоколадный маффин.</p>
+                            <div class="product__footer">
+                                <span class="product__price">850 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <h2 class="menu-section" id="breakfast">Breakfast</h2>
+                <div class="menu-grid">
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Pancakes" data-product-img="img/pancakes-600.webp" data-product-text="Состав: мука, молоко, яйцо, ягоды, сироп." aria-label="Открыть фото: Pancakes">
+                            <img class="product__img" src="img/pancakes-600.webp" width="600" height="600" loading="lazy" alt="Pancakes">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Pancakes</h3>
+                            <p class="product__text">Панкейки с ягодами и сиропом.</p>
+                            <div class="product__footer">
+                                <span class="product__price">1 800 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Omelette" data-product-img="img/omelette-600.webp" data-product-text="Состав: яйца, сыр, зелень." aria-label="Открыть фото: Omelette">
+                            <img class="product__img" src="img/omelette-600.webp" width="600" height="600" loading="lazy" alt="Omelette">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Omelette</h3>
+                            <p class="product__text">Омлет с сыром и зеленью.</p>
+                            <div class="product__footer">
+                                <span class="product__price">1 600 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <button class="product__media" type="button" data-product-title="Sandwich" data-product-img="img/sandwich-600.webp" data-product-text="Состав: хлеб, сыр, свежие овощи." aria-label="Открыть фото: Sandwich">
+                            <img class="product__img" src="img/sandwich-600.webp" width="600" height="600" loading="lazy" alt="Sandwich">
+                        </button>
+                        <div class="product__body">
+                            <h3 class="product__title">Sandwich</h3>
+                            <p class="product__text">Сэндвич с сыром и овощами.</p>
+                            <div class="product__footer">
+                                <span class="product__price">1 700 ₸</span>
+                                <a href="contacts.html" class="btn btn--small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Кнопка вызова внизу экрана (только телефон и планшет) -->
+        <a href="tel:+77000000000" class="mobile-cta">Call and order now!</a>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <a href="index.html" class="footer__logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom»">
+            </a>
+            <div class="footer__contacts">
+                <a class="footer__link" href="tel:+77000000000">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+                    +7 (700) 000-00-00
+                </a>
+                <a class="footer__link" href="https://www.openstreetmap.org/#map=12/40.74/-73.97"
+                   target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+                    New York
+                </a>
+            </div>
+            <nav class="footer__nav" aria-label="Меню в подвале">
+                <a href="services.html">Menu</a>
+                <a href="prices.html">Prices</a>
+                <a href="promo.html">Promo</a>
+                <a href="contacts.html">Contact us</a>
+            </nav>
+            <p class="footer__copy">© 2026 «Brew &amp; Bloom» coffee shop</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Наверх">↑</button>
+
+    <dialog class="dialog" id="product-dialog" aria-labelledby="product-title">
+        <img class="dialog__img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="600" height="450" alt="">
+        <div class="dialog__body">
+            <h2 id="product-title"></h2>
+            <p id="product-text"></p>
+            <form method="dialog">
+                <button class="btn">Закрыть</button>
+            </form>
+        </div>
+    </dialog>
+</body>
+
+</html>

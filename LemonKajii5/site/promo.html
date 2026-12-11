@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Promo</title>
+    <meta name="description" content="Акции и скидки кофейни Brew & Bloom: второй кофе за полцены, завтраки по выходным и бизнес-обед.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom» — на главную">
+            </a>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Main</a></li>
+                    <li><a href="services.html" class="nav__link">Menu</a></li>
+                    <li><a href="prices.html" class="nav__link">Prices</a></li>
+                    <li><a href="promo.html" class="nav__link nav__link--active">Promo</a></li>
+                    <li><a href="contacts.html" class="nav__link">Contact us</a></li>
+                </ul>
+
+                <a href="tel:+77000000000" class="mobile-call">☎ Позвонить</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <h1 class="page__title">Акции</h1>
+
+                <div class="alert alert-warning" role="alert">
+                    Все акции действуют до 31 декабря. Скидки не суммируются.
+                </div>
+
+                <!-- Карусель из 3 слайдов -->
+                <div id="promoCarousel" class="carousel slide mb-4 rounded-3 overflow-hidden" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/coffee-shop.webp" class="d-block w-100 promo-slide" fetchpriority="high" width="1060" height="707" alt="Бариста готовит кофе на кофемашине">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="h4">Акции этого сезона</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/jelly.webp" class="d-block w-100 promo-slide" width="1060" height="707" loading="lazy" alt="Десерты с ягодами и кремом">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="h4">Десерты вечером −20%</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/couple.webp" class="d-block w-100 promo-slide" width="1060" height="706" loading="lazy" alt="Две чашки капучино на столе">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="h4">Второй кофе за полцены</h2>
+                    </div>
+                </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#promoCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Назад</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#promoCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Вперёд</span>
+                    </button>
+                </div>
+
+                <!-- Только телефон -->
+                <p class="d-md-none fw-bold">Листайте вниз, чтобы увидеть все акции</p>
+
+                <!-- Только планшет и ПК -->
+                <div class="d-none d-md-flex align-items-center justify-content-between p-4 mb-4 rounded-3 bg-light">
+                    <p class="mb-0 fs-5">Подпишитесь на рассылку и получите кофе в подарок</p>
+                    <a href="contacts.html" class="btn btn-warning">Подписаться</a>
+                </div>
+
+                <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <article class="card h-100">
+                    <img src="img/couple-600.webp" class="card-img-top promo-img" width="600" height="400" loading="lazy" alt="Две чашки капучино на столе">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-danger align-self-start mb-2">−50%</span>
+                        <h2 class="card-title h5">Второй кофе за полцены</h2>
+                        <p class="card-text">Каждый будний день с 8:00 до 10:00.</p>
+                        <a href="contacts.html" class="btn btn-dark mt-auto">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <article class="card h-100">
+                    <img src="img/coffee-croissant-600.webp" class="card-img-top promo-img" width="600" height="400" loading="lazy" alt="Кофе и свежий круассан">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-success align-self-start mb-2">1 800 ₸</span>
+                        <h2 class="card-title h5">Утренний набор</h2>
+                        <p class="card-text">Капучино и круассан по выгодной цене.</p>
+                        <a href="contacts.html" class="btn btn-dark mt-auto">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <article class="card h-100">
+                    <img src="img/two-cups-600.webp" class="card-img-top promo-img" width="600" height="400" loading="lazy" alt="Две чашки чая с лимоном">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-warning text-dark align-self-start mb-2">1+1</span>
+                        <h2 class="card-title h5">Чай «два по цене одного»</h2>
+                        <p class="card-text">Каждый вторник на любой чай из меню.</p>
+                        <a href="contacts.html" class="btn btn-dark mt-auto">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <article class="card h-100">
+                    <img src="img/jelly-600.webp" class="card-img-top promo-img" width="600" height="400" loading="lazy" alt="Десерты с ягодами и кремом">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-danger align-self-start mb-2">−20%</span>
+                        <h2 class="card-title h5">Десерт вечером</h2>
+                        <p class="card-text">Скидка на все десерты после 18:00.</p>
+                        <a href="contacts.html" class="btn btn-dark mt-auto">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <article class="card h-100">
+                    <img src="img/breakfasts-yay-600.webp" class="card-img-top promo-img" width="600" height="401" loading="lazy" alt="Стол с завтраком: тосты, яичница, фрукты">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary align-self-start mb-2">−15%</span>
+                        <h2 class="card-title h5">Завтрак по выходным</h2>
+                        <p class="card-text">Скидка на все завтраки в субботу и воскресенье.</p>
+                        <a href="contacts.html" class="btn btn-dark mt-auto">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <article class="card h-100">
+                    <img src="img/soup-sandwich-600.webp" class="card-img-top promo-img" width="600" height="377" loading="lazy" alt="Томатный суп и гриль-сэндвичи">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-success align-self-start mb-2">3 200 ₸</span>
+                        <h2 class="card-title h5">Бизнес-обед</h2>
+                        <p class="card-text">Суп дня, сэндвич и американо с 12:00 до 15:00.</p>
+                        <a href="contacts.html" class="btn btn-dark mt-auto">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+                </div>
+
+                <h2 class="menu-section mt-5">Условия акций</h2>
+                <div class="accordion" id="rules">
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#rule1">
+                        Как получить скидку?
+                    </button>
+                </h3>
+                <div id="rule1" class="accordion-collapse collapse show" data-bs-parent="#rules">
+                    <div class="accordion-body">Назовите кассиру акцию или покажите эту страницу.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rule2">
+                        Действует ли акция на доставку?
+                    </button>
+                </h3>
+                <div id="rule2" class="accordion-collapse collapse" data-bs-parent="#rules">
+                    <div class="accordion-body">Нет, только при заказе в кофейне.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rule3">
+                        Суммируются ли скидки?
+                    </button>
+                </h3>
+                <div id="rule3" class="accordion-collapse collapse" data-bs-parent="#rules">
+                    <div class="accordion-body">Нет, действует одна самая выгодная скидка.</div>
+                </div>
+            </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <a href="index.html" class="footer__logo">
+                <img src="img/logo.svg" width="200" height="40" alt="«Brew &amp; Bloom»">
+            </a>
+            <div class="footer__contacts">
+                <a class="footer__link" href="tel:+77000000000">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+                    +7 (700) 000-00-00
+                </a>
+                <a class="footer__link" href="https://www.openstreetmap.org/#map=12/40.74/-73.97"
+                   target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+                    New York
+                </a>
+            </div>
+            <nav class="footer__nav" aria-label="Меню в подвале">
+                <a href="services.html">Menu</a>
+                <a href="prices.html">Prices</a>
+                <a href="promo.html">Promo</a>
+                <a href="contacts.html">Contact us</a>
+            </nav>
+            <p class="footer__copy">© 2026 «Brew &amp; Bloom» coffee shop</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Наверх">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
